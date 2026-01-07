@@ -5,6 +5,9 @@
 <h2>All Data: {{ getData() }}</h2>
 <input type="text" v-model="count"/>
 <h2>{{ count }}</h2>
+
+ <button v-on:click="show = !show">Toggle</button>
+  <p v-if="show">This is visible</p>
 </template>
 
 <script>
@@ -13,7 +16,8 @@ export default{
     data(){
         return{
             email:"sagar@test.com",
-            count: 10
+            count: 10,
+            show: true
         }
     },
     methods:{
