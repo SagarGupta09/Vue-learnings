@@ -1,6 +1,6 @@
 <template>
   <div>
-    <input v-model="newTask" placeholder="Enter task" />
+    <input v-model.trim="newTask" placeholder="Enter task" />
     <button @click="addTask">Add</button>
      <ul>
       <li v-for="task in tasks" :key="task.id">
@@ -21,14 +21,20 @@ export default {
      tasks : []
     }
   },
-  method: {
-        addTask(){
-            this.tasks.push({
-        id: Date.now(),
-        name: this.newTask
-      })
-      this.newTask = ''
-        }
+  methods: {
+       addTask() {
+  if (this.newTask.trim() === '') {
+    return
+  }
+
+  this.tasks.push({
+    id: Date.now(),
+    name: this.newTask
+  })
+
+  this.newTask = ''
+}
+
   }
 }
 </script>
