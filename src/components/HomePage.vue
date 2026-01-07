@@ -3,6 +3,8 @@
 <h2>email: {{ email }}</h2>
 <h1>Name: {{ getName() }}</h1>
 <h2>All Data: {{ getData() }}</h2>
+<input type="text" v-model="count"/>
+<h2>{{ count }}</h2>
 </template>
 
 <script>
@@ -10,7 +12,8 @@ export default{
     name:'HomePage',
     data(){
         return{
-            email:"sagar@test.com"
+            email:"sagar@test.com",
+            count: 10
         }
     },
     methods:{
