@@ -27,7 +27,7 @@ export default {
       this.count++;
     },
     submitForm() {
-      alert(`Form submitted! Name: ${this.name}`);
+      alert("Form submitted! Name:" +this.name);
     }
   },
   computed: {
