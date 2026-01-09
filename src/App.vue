@@ -1,15 +1,18 @@
 <template>
   <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg="Welcome to Your Vue.js App"/>
+  <HelloWorld msg="Slot in vue js"/>
+  <ChildComponent />
 </template>
 
 <script>
+import ChildComponent from './components/ChildComponent.vue';
 import HelloWorld from './components/HelloWorld.vue'
 
 export default {
   name: 'App',
   components: {
-    HelloWorld
+    HelloWorld,
+    ChildComponent
   }
 }
 </script>
