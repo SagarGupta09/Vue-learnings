@@ -1,5 +1,5 @@
 <template>
-  <h1>Routes</h1>
+  <h1>Home Page</h1>
 </template>
 
 <script>
