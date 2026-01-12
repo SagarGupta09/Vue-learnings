@@ -1,15 +1,17 @@
 <template>
-  <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg="Welcome to Your Vue.js App"/>
+  <HelloWorld msg="Vuex:Understanding the state management pattern"/>
+  <CounterPage />
 </template>
 
 <script>
+import CounterPage from './components/CounterPage.vue';
 import HelloWorld from './components/HelloWorld.vue'
 
 export default {
   name: 'App',
   components: {
-    HelloWorld
+    HelloWorld,
+    CounterPage
   }
 }
 </script>
