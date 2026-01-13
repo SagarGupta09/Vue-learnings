@@ -9,7 +9,9 @@
   },
   "dependencies": {
     "core-js": "^3.8.3",
-    "vue": "^3.2.13"
+    "vee-validate": "^4.15.1",
+    "vue": "^3.2.13",
+    "yup": "^1.7.1"
   },
   "devDependencies": {
     "@babel/core": "^7.12.16",
