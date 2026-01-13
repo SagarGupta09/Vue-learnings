@@ -1,9 +1,11 @@
 <template>
   <div class="hello">
    <h1>User details</h1>
-   <p v-for="item in list" :key="item">
- {{ item.id }}--- UserName:  {{ item.username }} <br /> Email:  {{ item.email }}
-   </p>
+  <ul class="item" v-for="item in list" :key="item.id">
+    <li>{{ item.id }}</li>
+    <li>{{ item.username }}</li>
+    <li>{{ item.email }}</li>
+  </ul>
   </div>
 </template>
 
@@ -24,3 +26,15 @@ export default {
   }
 }
 </script>
+<style>
+  .item{
+    display: flex;
+  }
+  .item li{
+        display: inline-block;
+    width: 205px;
+    border: 1px solid;
+    text-align: center;
+    padding: 10px;
+  }
+</style>
